@@ -1,0 +1,14 @@
+name: mllab
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scikit-learn
+  - scipy
+  - imbalanced-learn
+  - matplotlib
+  - seaborn
+  - ipykernel
+  - ipywidgets

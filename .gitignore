@@ -1,0 +1,6 @@
+# Ignore everything by default; only whitelisted files are tracked
+*
+!.gitignore
+!README.md
+!WhiteWine.ipynb
+!environment.yml
